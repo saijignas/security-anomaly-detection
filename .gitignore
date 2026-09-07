@@ -1,0 +1,13 @@
+venv/
+tools/
+data/*.csv
+*.pyc
+__pycache__/
+.pytest_cache/
+*.db
+eval/results.json
+eval/drift_results.json
+eval_run_log.txt
+diagnose_log.txt
+drift_run_log.txt
+.env

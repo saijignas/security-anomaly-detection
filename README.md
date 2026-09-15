@@ -1,5 +1,7 @@
 # Security Event Anomaly Detection Pipeline
 
+![CI](https://github.com/saijignas/security-anomaly-detection/actions/workflows/ci.yml/badge.svg)
+
 A streaming anomaly-detection pipeline over real, labeled network-traffic data: flow records are streamed through **Kafka**, aggregated into rolling behavioral windows, and scored by three independently evaluated detection approaches — a statistical baseline, an unsupervised **Isolation Forest**, and a **PyTorch LSTM autoencoder** over raw flow sequences — with a distribution-shift monitor watching for when the underlying traffic pattern has drifted enough to warrant retraining. Results and alerts are served over **FastAPI**, backed by **PostgreSQL**.
 
 ## Results at a glance
